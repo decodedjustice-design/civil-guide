@@ -102,6 +102,35 @@ export default function About() {
             </div>
           </section>
 
+          {/* About the Project */}
+          <section className="mb-16">
+            <div className="p-8 rounded-2xl bg-card border border-border">
+              <div className="flex items-center gap-3 mb-4">
+                <BookOpen className="w-6 h-6 text-primary" />
+                <h2 className="text-xl font-semibold text-foreground">About the Project</h2>
+              </div>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                Decoded Justice is a developing, plain-language legal-literacy and case-organization project
+                designed to help people better understand civil-rights concerns, navigate complex systems,
+                and prepare organized, source-grounded information for their own review or discussion with
+                qualified legal professionals.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                The project brings educational guides and practical workflows together with tools for
+                organizing case materials, preserving evidence references, building timelines, tracking
+                issues and claims, documenting communications, and preparing records or case packets.
+                Its goal is to make complicated information easier to review without blurring the difference
+                between source documents, a person's own account, disputed assertions, and questions that
+                remain unresolved.
+              </p>
+              <p className="text-muted-foreground leading-relaxed">
+                Decoded Justice is an evolving project. Content and tools may be incomplete and should be
+                checked against current primary sources and applicable law. The platform is not a law firm,
+                does not provide legal representation, and cannot guarantee an outcome.
+              </p>
+            </div>
+          </section>
+
           {/* What We Are / Are Not */}
           <section className="mb-16 grid md:grid-cols-2 gap-6">
             <div className="p-6 rounded-2xl bg-card border border-border">
